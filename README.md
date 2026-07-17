@@ -130,11 +130,11 @@ npm run dev
 
 ## Author
 
-Alka Sahu
+Abhishek Dubey
 
 B.Tech Computer Science Engineering
 
-Graphic Designer | Data Analytics Enthusiast
+Data Analytics Enthusiast
 
 ---
 
